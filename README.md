@@ -25,7 +25,7 @@ pip install tkmacosx
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/your-username/invoice-generator.git
+[git clone https://github.com/your-username/invoice-generator.git](https://github.com/Bhavyamehra11/Invoice_generator)
 cd invoice-generator
 
 ```
